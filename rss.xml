@@ -2,6 +2,73 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>AI Executive Intelligence — 25 November 2026</title>
+      <link>https://radheeshpm.github.io/ai-executive-brief/briefs/2026-11-25.html</link>
+      <guid isPermaLink="false">ai-executive-brief-2026-11-25</guid>
+      <pubDate>Wed, 25 Nov 2026 10:34:11 +0000</pubDate>
+      <description>&lt;h2&gt;AI Executive Intelligence — 25 November 2026&lt;/h2&gt;
+&lt;p&gt;&lt;em&gt;Curated from dated public RSS items. Linked sources support the news claims; implications are editorial analysis. Headlines/snippets may not independently establish every claim.&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;60-second executive summary&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Threat actors are increasingly operationalizing artificial intelligence in cyber offensive campaigns, demonstrated by suspected AI-driven attacks against Check Point security management servers across global financial and enterprise targets.&lt;/li&gt;
+&lt;li&gt;Vendor and open-source defensive countermeasures are leaning on agentic autonomy, exemplified by Cisco and OpenAI&amp;#x27;s launch of Shirudo to deploy dynamic eBPF mitigations ahead of software patches.&lt;/li&gt;
+&lt;li&gt;Regulators are escalating oversight of autonomous systems; the UK Financial Conduct Authority issued warnings over financial agentic AI alongside consumer surveys showing deep skepticism toward agent-driven payments.&lt;/li&gt;
+&lt;/ul&gt;&lt;h3&gt;Key developments&lt;/h3&gt;
+&lt;h4&gt;1. Check Point Management Servers Compromised in Suspected AI-Driven Campaign&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;What happened:&lt;/strong&gt; According to The Hacker News, threat cluster GreyNoise Threat 13 (GT13) has utilized AI-driven offensive tooling to breach 24 Check Point Security Management servers across 22 organizations worldwide, including financial services and government institutions.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; The deployment of AI-augmented exploit tooling accelerates automated targeting of enterprise security perimeters, compressing the response window for network defense teams.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Banking / delivery action:&lt;/strong&gt; Immediately audit external-facing Check Point management consoles, enforce strict IP whitelisting and multi-factor authentication, and inspect network logs for GT13 indicators of compromise.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Evidence: Reported&lt;/em&gt;&lt;br&gt;Sources: 
+&lt;a href="https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"&gt;The Hacker News — 2026-11-25&lt;/a&gt;&lt;/p&gt;
+&lt;h4&gt;2. OpenAI and Cisco Unveil Shirudo Runtime for Agent-Driven Linux Protection&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;What happened:&lt;/strong&gt; OpenAI and Cisco announced the release of Shirudo, an open-source Linux runtime designed to enable AI agents to autonomously generate dynamic eBPF controls that shield systems from active exploits while formal software patches are tested and deployed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Autonomous runtime mitigation via eBPF could significantly reduce zero-day vulnerability exposure windows for high-availability enterprise environments without necessitating system downtime.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Banking / delivery action:&lt;/strong&gt; Evaluate the Shirudo runtime in isolated sandbox environments to benchmark agent-generated eBPF rule efficacy against known attack vectors before considering production host intrusion prevention.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Evidence: Official announcement&lt;/em&gt;&lt;br&gt;Sources: 
+&lt;a href="https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html"&gt;The Hacker News — 2026-11-24&lt;/a&gt; | &lt;a href="https://openai.com/index/introducing-shirudo"&gt;OpenAI — 2026-11-23&lt;/a&gt;&lt;/p&gt;
+&lt;h4&gt;3. Broadcom Patches Critical VMware vCenter Authentication Bypass Zero-Day&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;What happened:&lt;/strong&gt; Broadcom released security advisories and patches for 23 vulnerabilities, including CVE-2026-123903, a CVSS 9.8 authentication bypass flaw in the VMware Directory Service (vmdir) impacting ESX and vCenter after active zero-day exploitation, according to The Hacker News.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; A hypervisor-level authentication bypass allows unauthorized threat actors full supervisory control over virtualized workloads, presenting severe systemic risks for hybrid-cloud banking infrastructure.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Banking / delivery action:&lt;/strong&gt; Treat CVE-2026-123903 remediation as an emergency change: verify hypervisor isolation, restrict administrative access to out-of-band management networks, and apply vendor hotfixes immediately.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Evidence: Reported&lt;/em&gt;&lt;br&gt;Sources: 
+&lt;a href="https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html"&gt;The Hacker News — 2026-11-24&lt;/a&gt;&lt;/p&gt;
+&lt;h4&gt;4. Unit 42 Warns of Vishing Campaigns Hijacking Cloud Accounts Across Financial Targets&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;What happened:&lt;/strong&gt; Palo Alto Networks Unit 42 reported responding to multiple waves of voice phishing (vishing) attacks launched by Com-affiliated actors targeting financial, healthcare, and legal sectors in the US, UK, and Australia to compromise cloud tenant credentials and extort organizations.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Targeted voice phishing consistently bypasses conventional multi-factor authentication defenses, allowing attackers to establish privileged cloud administrative footholds.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Banking / delivery action:&lt;/strong&gt; Mandate hardware-backed FIDO2/WebAuthn credentials for all cloud administrative roles to neutralize vishing-driven token interception and conduct refresher briefings for IT service desks.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Evidence: Reported&lt;/em&gt;&lt;br&gt;Sources: 
+&lt;a href="https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html"&gt;The Hacker News — 2026-11-25&lt;/a&gt;&lt;/p&gt;
+&lt;h4&gt;5. UK FCA Cautions Tech Platforms Over Financial AI Agents as Meta Launches Muse&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;What happened:&lt;/strong&gt; According to Finextra, the UK Financial Conduct Authority issued a warning that AI agents executing financial services face strict regulatory scrutiny as Meta rolled out its Muse AI agent in the UK, while survey data showed only 13% of Britons currently trust AI agents to execute payments.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Financial regulators are actively scrutinizing consumer-facing agentic systems, while customer hesitation highlights adoption hurdles for automated commerce and payment delegation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Banking / delivery action:&lt;/strong&gt; Establish deterministic human-in-the-loop authorization gates for all customer-facing AI agent pilots and ensure third-party agentic integrations align strictly with local financial conduct standards.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Evidence: Reported&lt;/em&gt;&lt;br&gt;Sources: 
+&lt;a href="https://www.finextra.com/newsarticle/48808/brits-wary-about-letting-ai-agents-make-payments-for-them?utm_medium=rssfinextra&amp;amp;utm_source=finextrafeed"&gt;Finextra — 2026-11-25&lt;/a&gt; | &lt;a href="https://www.finextra.com/newsarticle/48807/as-metas-muse-arrives-in-the-uk-fca-issues-agentic-ai-warning-to-tech-firms?utm_medium=rssfinextra&amp;amp;utm_source=finextrafeed"&gt;Finextra — 2026-11-24&lt;/a&gt;&lt;/p&gt;
+&lt;h4&gt;6. OpenAI Discloses Intrinsic Protein-Design Capabilities in GPT-6 Models&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;What happened:&lt;/strong&gt; OpenAI announced that its GPT-6 models have demonstrated intrinsic protein-design capabilities by generating molecular structures and sequences using reasoning and code, supported by laboratory testing confirming physical binding across five targets.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Expands frontier model applicability into core scientific discovery and biological synthesis, raising both technological potential in life-sciences financing and considerations regarding dual-use biosecurity controls.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Banking / delivery action:&lt;/strong&gt; Assess enterprise AI model access policies and compliance safeguards around dual-use scientific AI capabilities within healthcare and life-sciences investment divisions.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Evidence: Official announcement&lt;/em&gt;&lt;br&gt;Sources: 
+&lt;a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"&gt;OpenAI — 2026-11-24&lt;/a&gt;&lt;/p&gt;
+&lt;h3&gt;Three things to watch&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;Regulatory enforcement notices from the UK FCA regarding compliance boundaries for tech firms launching consumer financial AI agents.&lt;/li&gt;
+&lt;li&gt;Broader exploitation patterns and indicators of compromise tied to GreyNoise GT13&amp;#x27;s AI-assisted offensive infrastructure.&lt;/li&gt;
+&lt;li&gt;Enterprise rollout and third-party security audits of Cisco and OpenAI&amp;#x27;s open-source Shirudo eBPF runtime.&lt;/li&gt;
+&lt;/ol&gt;&lt;h3&gt;Experiment / proposal&lt;/h3&gt;
+&lt;p&gt;Pilot automated token exchange workflows using Amazon Cognito and trusted identity propagation in a staging environment to audit non-human AI agent access delegations against legacy role-based IAM policies.&lt;/p&gt;
+&lt;h3&gt;Bottom line&lt;/h3&gt;
+&lt;p&gt;As threat actors weaponize AI against critical perimeter appliances and cloud credentials, enterprise resilience hinges on adopting hardware-backed authentication and testing emerging agentic eBPF runtime defenses under strict governance.&lt;/p&gt;</description>
+      <sourceLinks>
+        <link>https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html</link>
+        <link>https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html</link>
+        <link>https://openai.com/index/introducing-shirudo</link>
+        <link>https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html</link>
+        <link>https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html</link>
+        <link>https://www.finextra.com/newsarticle/48808/brits-wary-about-letting-ai-agents-make-payments-for-them?utm_medium=rssfinextra&amp;utm_source=finextrafeed</link>
+        <link>https://www.finextra.com/newsarticle/48807/as-metas-muse-arrives-in-the-uk-fca-issues-agentic-ai-warning-to-tech-firms?utm_medium=rssfinextra&amp;utm_source=finextrafeed</link>
+        <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</link>
+      </sourceLinks>
+    </item>
+    <item>
       <title>AI Executive Intelligence — 21 November 2026</title>
       <link>https://radheeshpm.github.io/ai-executive-brief/briefs/2026-11-21.html</link>
       <guid isPermaLink="false">ai-executive-brief-2026-11-21</guid>
