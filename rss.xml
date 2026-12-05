@@ -2,6 +2,86 @@
 <rss version="2.0">
   <channel>
     <item>
+      <title>AI Executive Intelligence — 05 December 2026</title>
+      <link>https://radheeshpm.github.io/ai-executive-brief/briefs/2026-12-05.html</link>
+      <guid isPermaLink="false">ai-executive-brief-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 09:49:16 +0000</pubDate>
+      <description>&lt;h2&gt;AI Executive Intelligence — 05 December 2026&lt;/h2&gt;
+&lt;p&gt;&lt;em&gt;Curated from dated public RSS items. Linked sources support the news claims; implications are editorial analysis. Headlines/snippets may not independently establish every claim.&lt;/em&gt;&lt;/p&gt;
+&lt;h3&gt;60-second executive summary&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;AWS launched IAM agent identity and the Credential Daemon to secure AI agents and developer workstations with ephemeral credentials.&lt;/li&gt;
+&lt;li&gt;Financial institutions face heightened operational urgency as HSBC pauses non-mandatory tech to prioritize AI cyber defense, and New York DFS probes customer-facing AI deployments.&lt;/li&gt;
+&lt;li&gt;Nvidia&amp;#x27;s leadership turmoil intensifies following an SEC filing citing &amp;#x27;tone at the top&amp;#x27; issues, while OpenAI reportedly maintains a $50B annualized run rate amid evaluator pushback.&lt;/li&gt;
+&lt;/ul&gt;&lt;h3&gt;Key developments&lt;/h3&gt;
+&lt;h4&gt;1. AWS Introduces IAM Identity for AI Agents and Workload-Level Verification&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;What happened:&lt;/strong&gt; AWS announced a preview capability within AWS Identity and Access Management (IAM) providing each AI agent and workload with a distinct identity, managed centrally across organizations with AWS STS issuing short-lived credentials following workload verification.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Autonomous and agentic AI systems have historically shared broad credentials or service accounts; assigning individual, audited identities mitigates lateral movement risks in agentic workflows.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Banking / delivery action:&lt;/strong&gt; Evaluate the AWS IAM agent identity preview for internal agentic prototypes, ensuring zero-trust principles and ephemeral authorization apply to all automated pipelines.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Evidence: Official announcement&lt;/em&gt;&lt;br&gt;Sources: 
+&lt;a href="https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/"&gt;AWS Security — 2026-12-04&lt;/a&gt;&lt;/p&gt;
+&lt;h4&gt;2. HSBC Reallocates Entire Tech Workforce to Cybersecurity Amid AI and Crypto Risks&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;What happened:&lt;/strong&gt; HSBC paused all non-mandatory tech initiatives through year-end to direct technical staff exclusively toward cyber-resilience, citing rising AI-driven attack vectors and cryptographic concerns, according to Sky News reported via Finextra.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Demonstrates tier-1 financial institutions treating AI-enabled cyber threats and cryptographic transition as systemic, high-priority operational emergencies over standard feature delivery.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Banking / delivery action:&lt;/strong&gt; Conduct an immediate freeze on low-priority technical debt resolution to audit resilience against AI-orchestrated credential stuffing and examine cryptographic agility across banking APIs.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Evidence: Reported&lt;/em&gt;&lt;br&gt;Sources: 
+&lt;a href="https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news?utm_medium=rssfinextra&amp;amp;utm_source=finextrafeed"&gt;Finextra — 2026-12-04&lt;/a&gt;&lt;/p&gt;
+&lt;h4&gt;3. NY DFS Requests Comprehensive Inquiries Into Customer-Facing Bank AI&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;What happened:&lt;/strong&gt; The New York State Department of Financial Services (DFS) formally requested detailed submissions from banks, fintechs, and AI vendors regarding their deployment, testing, and oversight of customer-facing AI tools, according to Finextra.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Signals accelerating regulatory scrutiny targeting algorithmic transparency, consumer protection, and systemic risk controls within retail and commercial banking.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Banking / delivery action:&lt;/strong&gt; Prepare comprehensive audit documentation mapping governance structures, prompt safeguards, and human-in-the-loop controls for all production customer interaction models.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Evidence: Reported&lt;/em&gt;&lt;br&gt;Sources: 
+&lt;a href="https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services?utm_medium=rssfinextra&amp;amp;utm_source=finextrafeed"&gt;Finextra — 2026-12-04&lt;/a&gt;&lt;/p&gt;
+&lt;h4&gt;4. CISA Adds Exploited PingIDM and Azure API Management Flaws to KEV Catalog&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;What happened:&lt;/strong&gt; CISA added three actively exploited vulnerabilities impacting Ping Identity PingIDM (CVE-2026-80325, CVSS 9.3) and Microsoft Azure API Management to its Known Exploited Vulnerabilities catalog, setting a federal remediation deadline of December 7, 2026, according to The Hacker News.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Identity providers and cloud API gateways are foundational infrastructure components; unpatched vulnerabilities can expose enterprise single sign-on and inter-service authentication channels.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Banking / delivery action:&lt;/strong&gt; Verify immediate remediation and patch status across all exposed PingIDM and Azure API Management endpoints before the December 7 deadline.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Evidence: Reported&lt;/em&gt;&lt;br&gt;Sources: 
+&lt;a href="https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"&gt;The Hacker News — 2026-12-05&lt;/a&gt;&lt;/p&gt;
+&lt;h4&gt;5. AWS Releases Credential Daemon to Mitigate Developer and Coding Agent Exposure&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;What happened:&lt;/strong&gt; AWS introduced the AWS Credential Daemon to address developer workstation risks where human developers and automated coding agents maintain standing access across repositories, build pipelines, and cloud environments.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Developer laptops have emerged as a high-leverage intrusion point, especially as automated coding assistants inherit persistent cloud tokens.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Banking / delivery action:&lt;/strong&gt; Review workstation identity policies and pilot the Credential Daemon to eliminate static long-lived developer tokens on endpoints running generative coding tooling.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Evidence: Official announcement&lt;/em&gt;&lt;br&gt;Sources: 
+&lt;a href="https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/"&gt;AWS Security — 2026-12-04&lt;/a&gt;&lt;/p&gt;
+&lt;h4&gt;6. Nvidia Blames Executive &amp;#x27;Tone at the Top&amp;#x27; for Delayed SEC Filing&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;What happened:&lt;/strong&gt; Nvidia stated in an SEC filing that its quarterly reporting delay stemmed from an issue with the &amp;#x27;tone at the top&amp;#x27; as internal and regulatory inquiries involving executive leadership continue, according to TechCrunch.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Governance uncertainty at the core hardware supplier for global enterprise AI introduces supply chain and long-term procurement planning risks.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Banking / delivery action:&lt;/strong&gt; Stress-test enterprise multi-cloud compute roadmaps to reduce over-reliance on single-vendor hardware pipelines and evaluate alternative acceleration alternatives.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Evidence: Reported&lt;/em&gt;&lt;br&gt;Sources: 
+&lt;a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"&gt;TechCrunch AI — 2026-12-05&lt;/a&gt;&lt;/p&gt;
+&lt;h4&gt;7. OpenAI Annualized Revenue Reportedly at $50B Despite Platform Billing Issues&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;What happened:&lt;/strong&gt; TechCrunch reported that OpenAI&amp;#x27;s annualized revenue hovered around $50B with quarterly stagnation linked in part to billing glitches on frontier models, while independent evaluator Apollo Research complained of tightening lab restrictions.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; Enterprise dependence on proprietary foundation model providers must weigh commercial execution and third-party transparency constraints during vendor evaluations.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Banking / delivery action:&lt;/strong&gt; Monitor commercial billing accuracy on frontier LLM API invoices and audit transparency agreements when contracting third-party safety testing firms.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Evidence: Reported&lt;/em&gt;&lt;br&gt;Sources: 
+&lt;a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"&gt;TechCrunch AI — 2026-12-05&lt;/a&gt; | &lt;a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"&gt;TechCrunch AI — 2026-12-04&lt;/a&gt;&lt;/p&gt;
+&lt;h4&gt;8. Google Chrome Outlines Deprecation of P-256 CA Certificates for March 2027&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;What happened:&lt;/strong&gt; Google announced Chrome will stop trusting websites whose certificate authority chains rely on ECDSA P-256 starting March 15, 2027, displaying full-page warnings to users, according to The Hacker News.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why it matters:&lt;/strong&gt; ECDSA P-256 is ubiquitous across web infrastructure; deprecating CA root and intermediate keys will necessitate early PKI overhaul across enterprise and consumer banking domains.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Banking / delivery action:&lt;/strong&gt; Initiate an inventory of TLS certificate chains across customer-facing banking portals to replace P-256 CA roots well ahead of the March 2027 deadline.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Evidence: Reported&lt;/em&gt;&lt;br&gt;Sources: 
+&lt;a href="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"&gt;The Hacker News — 2026-12-04&lt;/a&gt;&lt;/p&gt;
+&lt;h3&gt;Three things to watch&lt;/h3&gt;&lt;ol&gt;
+&lt;li&gt;CISA enforcement deadline on December 7, 2026, for PingIDM and Azure API Management vulnerabilities.&lt;/li&gt;
+&lt;li&gt;Potential formal referral actions by the US Senate regarding Nvidia executive testimonies.&lt;/li&gt;
+&lt;li&gt;State regulatory guidance following New York DFS inquiries into customer-facing bank AI applications.&lt;/li&gt;
+&lt;/ol&gt;&lt;h3&gt;Experiment / proposal&lt;/h3&gt;
+&lt;p&gt;Test the new AWS Credential Daemon alongside the AWS IAM agent identity preview in a dedicated dev sandbox to assess whether automated coding agents function seamlessly without persistent local credentials.&lt;/p&gt;
+&lt;h3&gt;Bottom line&lt;/h3&gt;
+&lt;p&gt;AI governance and machine identity management are converging rapidly, compelling financial institutions to replace static tokens with agent-specific IAM controls while navigating tightening regulatory demands.&lt;/p&gt;</description>
+      <sourceLinks>
+        <link>https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/</link>
+        <link>https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news?utm_medium=rssfinextra&amp;utm_source=finextrafeed</link>
+        <link>https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services?utm_medium=rssfinextra&amp;utm_source=finextrafeed</link>
+        <link>https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</link>
+        <link>https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/</link>
+        <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
+        <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
+        <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
+        <link>https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html</link>
+      </sourceLinks>
+    </item>
+    <item>
       <title>AI Executive Intelligence — 04 December 2026</title>
       <link>https://radheeshpm.github.io/ai-executive-brief/briefs/2026-12-04.html</link>
       <guid isPermaLink="false">ai-executive-brief-2026-12-04</guid>
@@ -2140,29 +2220,5 @@
     <link>https://radheeshpm.github.io/ai-executive-brief/rss.xml</link>
     <description>Daily sourced AI intelligence, enterprise and banking implications</description>
     <language>en</language>
-    <item>
-      <title>AI Executive Intelligence - Test Edition</title>
-      <link>https://example.com</link>
-      <guid isPermaLink="false">ai-brief-test-001</guid>
-      <description>
-        &lt;h2&gt;Executive Summary&lt;/h2&gt;
-        &lt;p&gt;This is a test of the daily AI intelligence feed.&lt;/p&gt;
-
-        &lt;h2&gt;AI Product Developments&lt;/h2&gt;
-        &lt;p&gt;Future editions will cover OpenAI, Anthropic,
-        Google, Microsoft and AWS announcements.&lt;/p&gt;
-
-        &lt;h2&gt;Agentic AI Risks&lt;/h2&gt;
-        &lt;p&gt;Verified incidents, security implications
-        and recommended enterprise controls.&lt;/p&gt;
-
-        &lt;h2&gt;Banking Implications&lt;/h2&gt;
-        &lt;p&gt;Opportunities for financial institutions,
-        software engineering and technology delivery.&lt;/p&gt;
-
-        &lt;h2&gt;Recommended Action&lt;/h2&gt;
-        &lt;p&gt;One practical AI experiment or proposal per day.&lt;/p&gt;
-      </description>
-    </item>
   </channel>
 </rss>
