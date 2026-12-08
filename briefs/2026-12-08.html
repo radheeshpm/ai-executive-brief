@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b30">
+  <title>AI Executive Intelligence — 08 December 2026</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f4f6fa; color: #172338; font: 16px/1.7 system-ui, -apple-system, Segoe UI, sans-serif; }
+    header { background: #101b30; color: white; padding: 25px max(20px, calc((100vw - 850px)/2)); }
+    header strong { font-size: 1.12rem; }
+    header p { margin: 3px 0 0; color: #cbd5e1; font-size: .85rem; }
+    main { max-width: 850px; margin: 24px auto; padding: 0 16px 40px; }
+    article { background: white; border: 1px solid #e2e8f0; border-radius: 14px; padding: clamp(20px, 5vw, 42px); box-shadow: 0 4px 22px #1822380a; }
+    h2 { margin-top: 0; line-height: 1.25; font-size: clamp(1.55rem, 4vw, 2.15rem); }
+    h3 { margin-top: 2.2rem; border-top: 1px solid #e2e8f0; padding-top: 1.25rem; font-size: 1.25rem; }
+    h4 { font-size: 1.08rem; line-height: 1.45; margin: 1.7rem 0 .65rem; }
+    a { color: #135bb4; overflow-wrap: anywhere; }
+    li { margin-bottom: .6rem; }
+    p { margin: .7rem 0; }
+    nav { margin-bottom: 16px; font-size: .95rem; }
+    nav a { margin-right: 14px; }
+    footer { max-width: 850px; margin: 0 auto 32px; padding: 0 20px; color: #657187; font-size: .85rem; }
+  </style>
+</head>
+<body>
+<header><strong>AI Executive Intelligence Brief</strong><p>Enterprise AI · Security · Banking · Delivery</p></header>
+<main><nav><a href="../index.html">Latest briefing</a><a href="../rss.xml">RSS feed</a></nav><article><h2>AI Executive Intelligence — 08 December 2026</h2>
+<p><em>Curated from dated public RSS items. Linked sources support the news claims; implications are editorial analysis. Headlines/snippets may not independently establish every claim.</em></p>
+<h3>60-second executive summary</h3><ul>
+<li>Critical infrastructure and security supply chains face severe pressure following a compromised CI pipeline at HashiCorp and an actively exploited Microsoft Exchange zero-day cataloged by CISA.</li>
+<li>Adversaries are operationalizing AI at scale, evidenced by CrowdStrike reporting LLM-assisted intrusions compromising Apereo CAS MFA secrets and Interac disclosing an AI-assisted security incident.</li>
+<li>Major cloud and banking institutions are institutionalizing agent architectures and next-generation infrastructure, spanning AWS Bedrock AgentCore governance integrations to Bank of England digital asset clearing house authorisations.</li>
+</ul><h3>Key developments</h3>
+<h4>1. HashiCorp Urges Halt on Automated Terraform and Vault Upgrades Following CI Attack</h4>
+<p><strong>What happened:</strong> According to The Hacker News, HashiCorp has restricted new software releases and advised customers to temporarily pause automated upgrades of Terraform, Vault, and related products after an attack where automation accounts were leveraged to execute credential-harvesting code in its repositories.</p>
+<p><strong>Why it matters:</strong> Terraform and Vault represent foundational infrastructure-as-code and secrets-management tools across global financial systems; an integrity breach in their distribution or release pipeline poses severe supply chain contamination risks.</p>
+<p><strong>Banking / delivery action:</strong> Freeze automated pipeline deployments and container base-image updates for Terraform and Vault immediately, pin release hashes, and audit CI/CD execution service accounts for unauthorized credential access.</p>
+<p><em>Evidence: Reported</em><br>Sources: 
+<a href="https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html">The Hacker News — 2026-12-08</a></p>
+<h4>2. CISA Adds Critical Microsoft Exchange Zero-Day to Exploited Vulnerabilities Catalog</h4>
+<p><strong>What happened:</strong> According to The Hacker News, CISA added CVE-2026-145693 (CVSS 9.3) to its Known Exploited Vulnerabilities catalog. The unpatched spoofing vulnerability in Outlook Web Access allows attackers to run malicious JavaScript in active webmail sessions via specially crafted emails.</p>
+<p><strong>Why it matters:</strong> On-premises Microsoft Exchange servers remain prevalent in institutional enterprise environments, and an actively exploited zero-day enables threat actors to hijack user sessions and target internal banking correspondence.</p>
+<p><strong>Banking / delivery action:</strong> Identify and restrict internet-exposed Outlook Web Access interfaces, apply vendor-recommended interim mitigations, and enforce strict session monitoring across all on-premises Exchange servers.</p>
+<p><em>Evidence: Official announcement</em><br>Sources: 
+<a href="https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html">The Hacker News — 2026-12-08</a> | <a href="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html">The Hacker News — 2026-12-07</a></p>
+<h4>3. Adversaries Deploy AI-Assisted Workflows Against Identity Infrastructure and Payments Networks</h4>
+<p><strong>What happened:</strong> According to The Hacker News, CrowdStrike reported that an unknown attacker used large language model (LLM)-assisted agentic workflows to breach Apereo CAS servers and compromise roughly 9,000 MFA secrets. Concurrently, Canadian payments network Interac announced it suffered an AI-assisted data security incident, according to Finextra.</p>
+<p><strong>Why it matters:</strong> Threat actors are transitioning from hypothetical generative AI usage to operationalized, autonomous multi-step attacks targeting identity management layers and core financial network operators.</p>
+<p><strong>Banking / delivery action:</strong> Review multi-factor authentication server architectures, rotate high-privilege credentials and seeds, and implement behavioral detection capable of identifying rapid, multi-stage LLM-driven reconnaissance and credential harvesting.</p>
+<p><em>Evidence: Reported</em><br>Sources: 
+<a href="https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html">The Hacker News — 2026-12-07</a> | <a href="https://www.finextra.com/newsarticle/48865/canadas-interac-hit-by-ai-assisted-security-incident?utm_medium=rssfinextra&amp;utm_source=finextrafeed">Finextra — 2026-12-07</a></p>
+<h4>4. AWS Introduces Bedrock AgentCore Gateway for MCP Authentication and Boundary Guardrails</h4>
+<p><strong>What happened:</strong> AWS announced Amazon Bedrock AgentCore Gateway to unify multi-service authentication behind Model Context Protocol (MCP) endpoints using 3LO, 2LO, and IAM, eliminating raw credentials in agent code. AWS also announced boundary policy guardrails within AgentCore to intercept unsafe content before reaching agents.</p>
+<p><strong>Why it matters:</strong> Enterprise agent adoption has been stalled by fragmented credential handling across APIs and the operational risk of tool injection; standardized gateway-level auth and policy boundaries simplify regulated compliance.</p>
+<p><strong>Banking / delivery action:</strong> Pilot Bedrock AgentCore Gateway to centralize enterprise MCP tool connectivity, stripping static API credentials out of internal developer agent scripts while standardizing outbound IAM auditing.</p>
+<p><em>Evidence: Official announcement</em><br>Sources: 
+<a href="https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/">AWS ML — 2026-12-07</a> | <a href="https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/">AWS ML — 2026-12-07</a></p>
+<h4>5. Commonwealth Bank of Australia Deploys Agentic Data Lineage Architecture with AWS</h4>
+<p><strong>What happened:</strong> AWS announced that Commonwealth Bank of Australia and the AWS Generative AI Innovation Center developed CommDataIQ, an agentic data lineage tool using Amazon Bedrock AgentCore and Amazon Neptune Analytics that answers natural-language estate queries and reduces impact analysis time by more than 50%.</p>
+<p><strong>Why it matters:</strong> Regulatory compliance (such as BCBS 239) demands rigorous data lineage and change tracking across sprawling banking architectures, which traditionally requires weeks of manual analysis.</p>
+<p><strong>Banking / delivery action:</strong> Evaluate graph-database plus agentic architectures to automate regulatory data lineage tracking and downstream impact analysis across core banking databases.</p>
+<p><em>Evidence: Official announcement</em><br>Sources: 
+<a href="https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/">AWS ML — 2026-12-07</a></p>
+<h4>6. Bank of England Authorises ClearToken While UK Roadmap Targets Wholesale Tokenisation</h4>
+<p><strong>What happened:</strong> According to Finextra, London-based ClearToken secured Bank of England authorisation as the first new central counterparty clearing house in over a decade. Concurrently, the UK unveiled a regulatory roadmap targeting wholesale market tokenisation rules by 2028, and Lloyds launched a private digital asset wallet allowing corporate clients to tokenize deposits on public blockchains.</p>
+<p><strong>Why it matters:</strong> Regulatory clearing infrastructure and tier-one bank tokenized deposit rails are moving from speculative pilots to fully supervised market infrastructure.</p>
+<p><strong>Banking / delivery action:</strong> Assess institutional readiness for cleared digital asset workflows and track UK wholesale tokenisation regulatory requirements to align corporate treasury and deposit operations.</p>
+<p><em>Evidence: Reported</em><br>Sources: 
+<a href="https://www.finextra.com/newsarticle/48868/digital-asset-clearing-house-cleartoken-wins-bofe-authorisation?utm_medium=rssfinextra&amp;utm_source=finextrafeed">Finextra — 2026-12-08</a> | <a href="https://www.finextra.com/newsarticle/48863/lloyds-launches-private-digital-asset-wallet-for-corporate-clients?utm_medium=rssfinextra&amp;utm_source=finextrafeed">Finextra — 2026-12-07</a> | <a href="https://www.finextra.com/newsarticle/48862/uk-sets-2028-target-for-tokenised-market-rules?utm_medium=rssfinextra&amp;utm_source=finextrafeed">Finextra — 2026-12-07</a></p>
+<h4>7. AWS KMS Adds Post-Quantum ML-KEM Support to Replace RSA Encryption</h4>
+<p><strong>What happened:</strong> AWS Security announced support in AWS Key Management Service (AWS KMS) for Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM) keys, providing a managed, quantum-resistant alternative to RSA encryption for protecting data keys and enterprise secrets.</p>
+<p><strong>Why it matters:</strong> With cryptographic vulnerability awareness rising and post-quantum transitions gaining momentum, core financial data protection strategies must phase out vulnerable asymmetric algorithms.</p>
+<p><strong>Banking / delivery action:</strong> Catalog RSA-dependent AWS KMS keys across sensitive tier-1 applications and establish a migration roadmap to pilot ML-KEM encapsulation for at-rest and in-transit secret protection.</p>
+<p><em>Evidence: Official announcement</em><br>Sources: 
+<a href="https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/">AWS Security — 2026-12-07</a></p>
+<h3>Three things to watch</h3><ol>
+<li>Vendor disclosure from HashiCorp regarding repository investigation findings and integrity verifications for Vault and Terraform artifacts.</li>
+<li>Official security patch release and exploitation forensics from Microsoft for Exchange Server vulnerability CVE-2026-145693.</li>
+<li>Interac and Canadian regulatory updates detailing the exact attack vector and financial blast radius of the AI-assisted breach.</li>
+</ol><h3>Experiment / proposal</h3>
+<p>Deploy an isolated evaluation environment using Amazon Bedrock AgentCore Gateway to test Model Context Protocol (MCP) tool authentication and inbound/outbound guardrail policy controls without hardcoded credentials.</p>
+<h3>Bottom line</h3>
+<p>Today&#x27;s landscape demonstrates that adversaries are actively executing AI-assisted intrusions against identity providers and critical payment infrastructure, while core developer supply chains face live disruption; institutions must enforce immediate pipeline freezes, patch Exchange interfaces, and shift toward policy-governed agent architectures.</p></article></main>
+<footer>Compiled from public RSS headlines and summaries. Source claims are not independently verified. Analysis is editorial.</footer>
+</body>
+</html>
