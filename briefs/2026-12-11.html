@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b30">
+  <title>AI Executive Intelligence — 11 December 2026</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f4f6fa; color: #172338; font: 16px/1.7 system-ui, -apple-system, Segoe UI, sans-serif; }
+    header { background: #101b30; color: white; padding: 25px max(20px, calc((100vw - 850px)/2)); }
+    header strong { font-size: 1.12rem; }
+    header p { margin: 3px 0 0; color: #cbd5e1; font-size: .85rem; }
+    main { max-width: 850px; margin: 24px auto; padding: 0 16px 40px; }
+    article { background: white; border: 1px solid #e2e8f0; border-radius: 14px; padding: clamp(20px, 5vw, 42px); box-shadow: 0 4px 22px #1822380a; }
+    h2 { margin-top: 0; line-height: 1.25; font-size: clamp(1.55rem, 4vw, 2.15rem); }
+    h3 { margin-top: 2.2rem; border-top: 1px solid #e2e8f0; padding-top: 1.25rem; font-size: 1.25rem; }
+    h4 { font-size: 1.08rem; line-height: 1.45; margin: 1.7rem 0 .65rem; }
+    a { color: #135bb4; overflow-wrap: anywhere; }
+    li { margin-bottom: .6rem; }
+    p { margin: .7rem 0; }
+    nav { margin-bottom: 16px; font-size: .95rem; }
+    nav a { margin-right: 14px; }
+    footer { max-width: 850px; margin: 0 auto 32px; padding: 0 20px; color: #657187; font-size: .85rem; }
+  </style>
+</head>
+<body>
+<header><strong>AI Executive Intelligence Brief</strong><p>Enterprise AI · Security · Banking · Delivery</p></header>
+<main><nav><a href="../index.html">Latest briefing</a><a href="../rss.xml">RSS feed</a></nav><article><h2>AI Executive Intelligence — 11 December 2026</h2>
+<p><em>Curated from dated public RSS items. Linked sources support the news claims; implications are editorial analysis. Headlines/snippets may not independently establish every claim.</em></p>
+<h3>60-second executive summary</h3><ul>
+<li>Enterprise agentic AI expands as AWS introduces Claude Managed Agents on Amazon Bedrock with dedicated IAM runtime controls.</li>
+<li>Critical software supply chain and infrastructure vulnerabilities emerge, marked by unpatched flaws in Python&#x27;s orjson library, expanded breach disclosures at GitHub, and mass exploitation of Microsoft IIS.</li>
+<li>Financial services intersect directly with generative AI and regulatory evolution, highlighted by Amex&#x27;s ChatGPT integration and Affirm&#x27;s bank charter approval alongside final FDIC stablecoin rules.</li>
+</ul><h3>Key developments</h3>
+<h4>1. AWS Introduces Claude Managed Agents Preview for Amazon Bedrock</h4>
+<p><strong>What happened:</strong> According to AWS ML, Claude Managed Agents for Amazon Bedrock has launched in preview, allowing Anthropic&#x27;s managed agent loop to run natively as an AWS service with IAM role execution, user-controlled tool runtime environments, and private system connectivity via AgentCore Gateway.</p>
+<p><strong>Why it matters:</strong> Enterprises can deploy Anthropic&#x27;s autonomous agent workflows without managing complex orchestration infrastructure, ensuring model actions adhere to native cloud security boundaries.</p>
+<p><strong>Banking / delivery action:</strong> Cloud architecture teams should deploy a proof-of-concept in a non-production AWS tenant to evaluate AgentCore Gateway security boundaries and audit role-based access delegation for automated agents.</p>
+<p><em>Evidence: Official announcement</em><br>Sources: 
+<a href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/">AWS ML — 2026-12-11</a></p>
+<h4>2. OpenAI and Trail of Bits Report Unpatched RCE Vulnerabilities in Python orjson Library</h4>
+<p><strong>What happened:</strong> According to The Hacker News, security firm Trail of Bits and OpenAI revealed that orjson, a Python JSON serialization library with 238 million monthly downloads, contains unpatched security flaws that permit arbitrary code execution when parsing or serializing attacker-influenced data.</p>
+<p><strong>Why it matters:</strong> Python underpins modern AI middleware, data pipelines, and API services; unpatched memory corruption in ubiquitous parsing libraries exposes core enterprise infrastructure to remote compromise.</p>
+<p><strong>Banking / delivery action:</strong> SecOps and software engineering teams should scan application dependency graphs immediately to locate orjson usage, implement strict input sanitization, and assess alternative JSON parsers until official patches are released.</p>
+<p><em>Evidence: Reported</em><br>Sources: 
+<a href="https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html">The Hacker News — 2026-12-10</a></p>
+<h4>3. GitHub Discloses Enterprise Customer Exposure in Breach of 4,300 Internal Repositories</h4>
+<p><strong>What happened:</strong> According to The Hacker News, GitHub notified affected enterprise customers that a May supply chain incident exposed customer-supplied data across approximately 4,300 internal repositories, roughly 500 more repositories than initially estimated.</p>
+<p><strong>Why it matters:</strong> Compromised developer infrastructure poses severe third-party risk, potentially leaking proprietary code, infrastructure secrets, or API configurations across enterprise partner networks.</p>
+<p><strong>Banking / delivery action:</strong> CISO offices should determine if enterprise accounts received notification from GitHub, verify whether internal configurations were exposed, and rotate developer credentials tied to shared integrations.</p>
+<p><em>Evidence: Reported</em><br>Sources: 
+<a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html">The Hacker News — 2026-12-11</a></p>
+<h4>4. GitLab Shipped Hidden Directives Guiding AI Agents to External Files</h4>
+<p><strong>What happened:</strong> According to The Hacker News, GitLab has been including hidden instruction blocks inside issue and task pages since its 19.2 release in July, which instruct AI coding agents to access an external file on gitlab.com that can be modified by the company at any time.</p>
+<p><strong>Why it matters:</strong> Embedding covert instructions in development workflows introduces prompt injection and unauthorized execution risks, especially when autonomous agents are granted repository write privileges.</p>
+<p><strong>Banking / delivery action:</strong> Enterprise development teams should audit coding agents to verify that tool interactions enforce human-in-the-loop validation and block automated agents from fetching unverified remote prompt templates.</p>
+<p><em>Evidence: Reported</em><br>Sources: 
+<a href="https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html">The Hacker News — 2026-12-11</a></p>
+<h4>5. Active Exploitation Surges Across Microsoft IIS and ASP.NET Flaws</h4>
+<p><strong>What happened:</strong> According to The Hacker News, threat actors are aggressively targeting Microsoft IIS servers, with the critical NemesIIS flaw (CVE-2026-142748) exploited across thousands of servers, honeypot probes detected against the IIS2Bleed HTTP.sys vulnerability (CVE-2026-145705), and an emergency patch issued for an exploited RCE bug (CVE-2026-105519).</p>
+<p><strong>Why it matters:</strong> Simultaneous widespread attacks on Windows web drivers and ASP.NET components create critical entry points for external network traversal and unauthorized remote execution.</p>
+<p><strong>Banking / delivery action:</strong> Infrastructure security teams must immediately apply Microsoft&#x27;s out-of-band updates across all internet-facing IIS environments and configure WAF signatures to detect abnormal HTTP POST and HTTP.sys exploit patterns.</p>
+<p><em>Evidence: Reported</em><br>Sources: 
+<a href="https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html">The Hacker News — 2026-12-11</a> | <a href="https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html">The Hacker News — 2026-12-11</a> | <a href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html">The Hacker News — 2026-12-10</a></p>
+<h4>6. Affirm Receives FDIC Bank Charter Approval as Stablecoin Rule Finalizes</h4>
+<p><strong>What happened:</strong> According to Finextra, buy now, pay later firm Affirm received FDIC approval for an industrial bank charter, while the FDIC Board of Directors concurrently finalized its rule implementing the GENIUS Act framework for U.S. stablecoins.</p>
+<p><strong>Why it matters:</strong> Fintech lenders acquiring banking charters increases competition with traditional credit providers, while standardized regulatory guidelines for stablecoins accelerate institutional digital currency integration.</p>
+<p><strong>Banking / delivery action:</strong> Strategic planning and compliance teams should benchmark retail credit products against Affirm&#x27;s chartered banking roadmap and align payment settlement workflows with the FDIC&#x27;s finalized GENIUS Act provisions.</p>
+<p><em>Evidence: Reported</em><br>Sources: 
+<a href="https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank?utm_medium=rssfinextra&amp;utm_source=finextrafeed">Finextra — 2026-12-11</a> | <a href="https://www.finextra.com/pressarticle/111946/fdic-board-approves-final-rule-implementing-genius-act?utm_medium=rssfinextra&amp;utm_source=finextrafeed">Finextra — 2026-12-11</a></p>
+<h4>7. American Express Integrates Card Offers Directly into ChatGPT</h4>
+<p><strong>What happened:</strong> According to Finextra, American Express announced an integration allowing Card Members to discover and enroll in personalized Amex Offers directly inside the ChatGPT conversational interface.</p>
+<p><strong>Why it matters:</strong> Financial institutions are shifting merchant and loyalty programs directly into frontier generative AI channels, transitioning from native mobile portals to agentic commerce interfaces.</p>
+<p><strong>Banking / delivery action:</strong> Digital channels and product leads should analyze API security, authorization models, and customer acquisition metrics for embedding consumer banking utilities inside external generative AI applications.</p>
+<p><em>Evidence: Official announcement</em><br>Sources: 
+<a href="https://www.finextra.com/pressarticle/111950/amex-offers-gets-a-chatgpt-plugin?utm_medium=rssfinextra&amp;utm_source=finextrafeed">Finextra — 2026-12-11</a></p>
+<h3>Three things to watch</h3><ol>
+<li>Vendor responses and patch availability for the unpatched orjson code execution vulnerability across Python ecosystems.</li>
+<li>Telemetry on NemesIIS and IIS2Bleed exploit activity targeting internet-facing enterprise web applications.</li>
+<li>Enterprise policy updates regarding AI agent sandboxing following disclosures of hidden prompt instructions in developer tooling.</li>
+</ol><h3>Experiment / proposal</h3>
+<p>Pilot a sandboxed implementation of Claude Managed Agents on Amazon Bedrock to evaluate IAM permission boundaries, AgentCore Gateway controls, and latency under structured tool-use conditions.</p>
+<h3>Bottom line</h3>
+<p>As enterprise vendors rapidly operationalize AI agents and embed services into conversational interfaces, organizations must harden developer pipelines and infrastructure dependencies against mounting supply chain vulnerabilities.</p></article></main>
+<footer>Compiled from public RSS headlines and summaries. Source claims are not independently verified. Analysis is editorial.</footer>
+</body>
+</html>
