@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b30">
+  <title>AI Executive Intelligence — 28 December 2026</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f4f6fa; color: #172338; font: 16px/1.7 system-ui, -apple-system, Segoe UI, sans-serif; }
+    header { background: #101b30; color: white; padding: 25px max(20px, calc((100vw - 850px)/2)); }
+    header strong { font-size: 1.12rem; }
+    header p { margin: 3px 0 0; color: #cbd5e1; font-size: .85rem; }
+    main { max-width: 850px; margin: 24px auto; padding: 0 16px 40px; }
+    article { background: white; border: 1px solid #e2e8f0; border-radius: 14px; padding: clamp(20px, 5vw, 42px); box-shadow: 0 4px 22px #1822380a; }
+    h2 { margin-top: 0; line-height: 1.25; font-size: clamp(1.55rem, 4vw, 2.15rem); }
+    h3 { margin-top: 2.2rem; border-top: 1px solid #e2e8f0; padding-top: 1.25rem; font-size: 1.25rem; }
+    h4 { font-size: 1.08rem; line-height: 1.45; margin: 1.7rem 0 .65rem; }
+    a { color: #135bb4; overflow-wrap: anywhere; }
+    li { margin-bottom: .6rem; }
+    p { margin: .7rem 0; }
+    nav { margin-bottom: 16px; font-size: .95rem; }
+    nav a { margin-right: 14px; }
+    footer { max-width: 850px; margin: 0 auto 32px; padding: 0 20px; color: #657187; font-size: .85rem; }
+  </style>
+</head>
+<body>
+<header><strong>AI Executive Intelligence Brief</strong><p>Enterprise AI · Security · Banking · Delivery</p></header>
+<main><nav><a href="../index.html">Latest briefing</a><a href="../rss.xml">RSS feed</a></nav><article><h2>AI Executive Intelligence — 28 December 2026</h2>
+<p><em>Curated from dated public RSS items. Linked sources support the news claims; implications are editorial analysis. Headlines/snippets may not independently establish every claim.</em></p>
+<h3>60-second executive summary</h3><ul>
+<li>Mistral AI disclosed an unauthorized intrusion into its Vibe cloud sandboxes, threatening exposure of customer code repositories and operational files.</li>
+<li>Critical infrastructure and IT platforms faced intense exposure as Apache patched a pre-auth RCE in ActiveMQ and Halo forced its hosted PSA platform offline due to a public exploit chain.</li>
+<li>AI governance and security intersect across geopolitics and technical guardrails, spanning Google&#x27;s crypto safeguards in Gemini to high-level political resistance against stricter chip export controls.</li>
+</ul><h3>Key developments</h3>
+<h4>1. Mistral AI Discloses Intrusion into Vibe Assistant Workspaces Exposing Customer Code</h4>
+<p><strong>What happened:</strong> According to The Hacker News, Mistral AI informed customers that an unidentified intruder breached a limited number of its Vibe cloud sandboxes in early November. These temporary environments, used by the Vibe assistant for coding and workplace automation, may have contained customer source code cloned from GitHub repositories as well as uploaded files and secrets.</p>
+<p><strong>Why it matters:</strong> Cloud-based developer assistants and AI coding sandboxes represent high-value attack surfaces because they ingest proprietary intellectual property, API keys, and internal repositories during active execution.</p>
+<p><strong>Banking / delivery action:</strong> Audit enterprise use of third-party AI coding sandboxes, enforce strict data loss prevention rules blocking repository sync to external assistants, and rotate any credentials potentially loaded into hosted AI developer workspaces.</p>
+<p><em>Evidence: Reported</em><br>Sources: 
+<a href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html">The Hacker News — 2026-12-28</a></p>
+<h4>2. Google Implements Guardrails to Prevent Gemini from Weakening Cryptographic Standards</h4>
+<p><strong>What happened:</strong> According to TechCrunch, Google announced it is adding dedicated safety guardrails to its Gemini model family to prevent the AI from generating code or recommendations that deliberately weaken or bypass cryptographic protections.</p>
+<p><strong>Why it matters:</strong> As enterprises increasingly rely on generative models for software engineering, unconstrained models risk generating subtly compromised cipher suites, weak key exchanges, or deliberate backdoors into production codebases.</p>
+<p><strong>Banking / delivery action:</strong> Update AI code generation review protocols to require automated cryptographic validation scans and static analysis checks before any model-generated security logic reaches deployment.</p>
+<p><em>Evidence: Reported</em><br>Sources: 
+<a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">TechCrunch AI — 2026-12-27</a></p>
+<h4>3. Apache ActiveMQ Discloses Critical Pre-Authentication RCE Flaw in WebSocket Connectors</h4>
+<p><strong>What happened:</strong> According to The Hacker News, Apache disclosed a critical vulnerability in ActiveMQ Classic that allows unauthenticated remote code execution on brokers with exposed WebSocket connectors enabled. Patches were released in versions 5.19.13 and 6.4.1 alongside advisories for Apache Airflow provider packages.</p>
+<p><strong>Why it matters:</strong> ActiveMQ forms the backbone of core banking messaging and integration pipelines; internet-facing or lateral-accessible brokers running unauthenticated RCE flaws expose critical transaction flows to compromise.</p>
+<p><strong>Banking / delivery action:</strong> Immediately verify broker inventory, disable unnecessary WebSocket connectors, and upgrade ActiveMQ instances to 5.19.13 or 6.4.1 across internal and perimeter message queues.</p>
+<p><em>Evidence: Official announcement</em><br>Sources: 
+<a href="https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html">The Hacker News — 2026-12-28</a></p>
+<h4>4. Halo Pulls Entire Hosted PSA Platform Offline Following Public Exploit Chain</h4>
+<p><strong>What happened:</strong> According to The Hacker News, vendor Halo took its hosted HaloPSA software platform offline after a security researcher published a functional proof-of-concept exploit chain that permits unauthenticated remote code execution on HaloPSA servers.</p>
+<p><strong>Why it matters:</strong> PSA platforms hold privileged remote access, billing data, and client ticket histories for IT teams and managed service providers, turning them into potent jump hosts for supply chain attacks.</p>
+<p><strong>Banking / delivery action:</strong> Evaluate downstream reliance on MSPs utilizing HaloPSA, verify network segmentation boundaries against vendor management tooling, and monitor for unauthorized authentication attempts from external support portals.</p>
+<p><em>Evidence: Reported</em><br>Sources: 
+<a href="https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html">The Hacker News — 2026-12-28</a></p>
+<h4>5. Asia-Pacific Region Placed on Alert Following Suspected AI-Assisted Payment Attacks</h4>
+<p><strong>What happened:</strong> According to TechCrunch, authorities and financial firms in the Asia-Pacific region closed 2026 on elevated alert after a suspected AI-assisted cyber attack struck China&#x27;s payment ecosystem, compounding widespread regional data compromises.</p>
+<p><strong>Why it matters:</strong> Threat actors are increasingly leveraging automation and machine learning to optimize reconnaissance, exploit chaining, and payment transaction manipulation across banking payment networks.</p>
+<p><strong>Banking / delivery action:</strong> Elevate fraud detection thresholds on regional clearing pathways, conduct threat-hunting sweeps across cross-border settlement endpoints, and simulate AI-augmented social engineering threats against payment operations desks.</p>
+<p><em>Evidence: Reported</em><br>Sources: 
+<a href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/">TechCrunch AI — 2026-12-27</a></p>
+<h4>6. White House Pushback Threatens Stricter Congressional Chip Export Legislation</h4>
+<p><strong>What happened:</strong> According to TechCrunch, a communication sent on behalf of Donald Trump cautioned congressional Republicans that proposed legislation imposing expanded chip export controls could destabilize cross-strait relations and make conflict over Taiwan inevitable.</p>
+<p><strong>Why it matters:</strong> Policy uncertainty surrounding semiconductor and advanced hardware export curbs creates supply chain instability for enterprise hardware procurement and AI accelerator deployments.</p>
+<p><strong>Banking / delivery action:</strong> Stress-test multi-year infrastructure delivery schedules against potential trade disruption scenarios, and assess multi-cloud AI infrastructure alternatives that reduce dependency on specialized on-premise accelerator hardware.</p>
+<p><em>Evidence: Reported</em><br>Sources: 
+<a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/">TechCrunch AI — 2026-12-27</a></p>
+<h3>Three things to watch</h3><ol>
+<li>Remediation disclosures from Mistral AI regarding customer data and repository exposure in Vibe sandboxes.</li>
+<li>Availability and rollout timeline for patches in hosted and on-premise HaloPSA instances following full service restoration.</li>
+<li>Legislative negotiations in the US Congress regarding semiconductor export control bills and hardware trade policies.</li>
+</ol><h3>Experiment / proposal</h3>
+<p>Pilot automated pre-commit static analysis checks to catch and block any developer submissions that utilize unapproved cloud-based AI code assistants or unauthenticated third-party execution sandboxes.</p>
+<h3>Bottom line</h3>
+<p>Recent incidents across AI developer workspaces and enterprise middleware underline that foundational infrastructure hygiene and tight boundary controls remain paramount as AI-augmented threats evolve.</p></article></main>
+<footer>Compiled from public RSS headlines and summaries. Source claims are not independently verified. Analysis is editorial.</footer>
+</body>
+</html>
